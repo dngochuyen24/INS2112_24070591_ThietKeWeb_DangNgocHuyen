@@ -2,7 +2,7 @@ session 4 - https://drive.google.com/file/d/1B0H8odYATIgThKbKKWSGfw_cGfqE2osj/vi
 Session 5 - https://drive.google.com/file/d/1FmQCM48uyLEhJWRbFK-BihrgI35zP-6i/view?usp=sharing
 Session 6 - https://drive.google.com/file/d/1hOHtBzfvoOxRihtdwqjbgTd01VRpV5GB/view?usp=sharing
 Session 7 - https://drive.google.com/file/d/1lZAxNOHwWFWJe00gKB4GeynXdjnHv_6y/view?usp=sharing
-Session 8 - 
+Session 8 - https://drive.google.com/file/d/1igqvJp23PkdixMu1cegPjP1K80NlY_j9/view?usp=sharing
 Session 9 - 
 Session 10 -
 Session 11 -
